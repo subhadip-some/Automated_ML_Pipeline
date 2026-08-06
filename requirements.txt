@@ -1,0 +1,7 @@
+pandas
+matplotlib
+seaborn
+optuna
+ydata-profiling
+scikit-learn
+joblib
